@@ -18,7 +18,6 @@ vw: viewport width
   text-decoration: none;
   font-family: "Inter", sans-serif;
 }
-
 h1, h3 {
   font-family: "Playfair Display", serif;
 }
@@ -26,7 +25,7 @@ h1, h3 {
 header {
   background-color: #eeebe6e5;
   backdrop-filter: blur(8px);  /*borrado do background*/ 
-  padding: 20px 200px;
+  padding: 20px 100px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -35,9 +34,18 @@ header {
   z-index: 99;
   border: 1px solid #4a342829;
 }
+header>h1 {
+  display: none;
+  margin-right: 20%;
+  font-family: "Comfortaa", sans-serif;
+
+}
 
 .img-logo {
   height: 80px;
+}
+.nav-header i {
+  display: none;
 }
 
 .ul-nav {
@@ -60,6 +68,7 @@ header {
   border-radius: 16px;
   background-color: #4a3428;
   color: #fff;
+ 
 }
 
 
@@ -125,6 +134,7 @@ main {
   padding: 64px 100px;
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap-reverse;
 }
 
 .section-sobre-nos img {
@@ -134,7 +144,7 @@ main {
 }
 
 .div-texto-sobre-nos {
-  width: 46%;
+  width: 500px;
 }
 
 .titulo-sobre-nos, .section-produtos h1, section#avaliacoes h1 {
@@ -174,7 +184,7 @@ main {
 
 .div-cards {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(auto-fit,  minmax(400px,1fr));
   gap: 30px;
   justify-items: center;
 }
@@ -257,7 +267,7 @@ section#avaliacoes {
 
 .div-cards-avaliacoes {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   gap: 10px;
 }
 
@@ -285,4 +295,76 @@ section#avaliacoes {
   object-fit: cover;
   border-radius: 50%;
   border: 2px solid #D4AF37;
+}
+@media (width <=1200px){
+  .section-sobre-nos {
+    padding: 64px 50px;
+    justify-content: center;
+  }
+    .section-sobre-nos img {
+      margin-bottom: 30px;
+    }
+}
+@media (width <= 1030px) {
+  .section-sobre-nos {
+      justify-content: center;
+    }
+    
+          
+  .section-produtos {
+      padding: 64px 50px; }
+}
+@media (width <= 724px) {
+  header {
+    justify-content: start;
+    gap: 10px;
+    padding: 20px 20px;
+  }
+  header img {
+    display: none;
+  }
+  header>h1 {
+    display:  inline;
+    text-wrap: nowrap;
+    margin-right: 10%;
+  }
+  .nav-header {
+    order: -1;
+  }
+  .nav-header i {
+      display: inline;
+    }
+  .ul-nav {
+    flex-direction: column;
+    display: none;
+    justify-content: start;
+    
+  }
+  .btn-header {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+  .section-banner h1 {
+    font-size: 40px;
+  }
+  .section-banner h2 {
+    font-size: 16px;
+  }
+  .section-sobre-nos img {
+    height: 400px;
+  }
+  .div-texto-sobre-nos {
+    width: 400px;
+  }
+  .section-produtos, section#avaliacoes, .section-sobre-nos {
+    padding: 64px 10px;
+  }
+  .section-produtos h2 {
+    width: 80%;
+  }
+ 
+  
+}
+@media (width < 415px) {
+  
 }
