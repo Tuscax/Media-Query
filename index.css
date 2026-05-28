@@ -326,7 +326,7 @@ section#avaliacoes {
   header>h1 {
     display:  inline;
     text-wrap: nowrap;
-    margin-right: 10%;
+    margin-right: 40%;
   }
   .nav-header {
     order: -1;
@@ -339,6 +339,15 @@ section#avaliacoes {
     display: none;
     justify-content: start;
     
+  }
+  .ul-nav.ative {
+    display: flex;
+    position: absolute;
+    background-color: #F5EDE3;
+    top:72px;
+    left: 0;
+    padding: 20px;
+    border-radius: 0 16px 16px 0 ;
   }
   .btn-header {
     display: flex;
@@ -365,6 +374,8 @@ section#avaliacoes {
  
   
 }
-@media (width < 415px) {
-  
+@media (width < 535px) {
+  header>h1 {
+    margin-right: 20%;
+  }
 }

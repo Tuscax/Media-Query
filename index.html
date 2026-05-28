@@ -23,9 +23,9 @@
     <img class="img-logo" src="https://tan-snort-70284350.figma.site/_assets/v11/daa5d3c42890427918d72c8e15e7328475a7be6e.png" alt="logo Digital Brownie">
     <nav class="nav-header">
 <span class="teste">
-      <i class="fa-solid fa-bars"></i>
+      <i id="btn" class="fa-solid fa-bars"></i>
     </span>
-      <ul class="ul-nav">
+      <ul id="menu" class="ul-nav">
         <li><a href="#sobre-nos">About</a></li>
         <li><a href="#produtos">Products</a></li>
         <li><a href="#avaliacoes">Reviews</a></li>
@@ -180,6 +180,15 @@
     </section>
   </main>
   <footer id="footer"></footer>
+<script>
+  const btn = document.getElementById("btn")
+  const menu = document.getElementById("menu")
+  console.log(btn)
+//addEventListener recebe 2 parametros, 1* qual evento e 2* o que será executado
+  btn.addEventListener("click",() => {
+    menu.classList.toggle("ative")
+  })
+</script>
 </body>
 
 </html>
